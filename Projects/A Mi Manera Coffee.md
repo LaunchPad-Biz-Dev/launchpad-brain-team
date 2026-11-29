@@ -6,6 +6,7 @@ tier: primary
 package: Creative Only
 start_date: 2026-10-02
 tags: [food-service, coffee, onboarding-2026-10, chicano]
+related: ["[[Projects/00-INDEX]]"]
 ---
 
 # A Mi Manera Coffee

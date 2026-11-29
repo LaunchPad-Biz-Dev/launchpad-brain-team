@@ -6,6 +6,7 @@ tier: primary
 package: Essential
 start_date: 2026-10-01
 tags: [fitness, boxing, onboarding-2026-10, local-vegas]
+related: ["[[Projects/00-INDEX]]"]
 ---
 
 # DAUNTLESS BOXING GYM

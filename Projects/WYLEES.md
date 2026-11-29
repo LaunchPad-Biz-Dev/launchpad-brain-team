@@ -6,6 +6,7 @@ tier: primary
 package: Essential
 start_date: 2026-05-21
 tags: [education, public-charter-school, onboarding-2026-05, local-vegas]
+related: ["[[Projects/00-INDEX]]"]
 ---
 
 # WYLEES

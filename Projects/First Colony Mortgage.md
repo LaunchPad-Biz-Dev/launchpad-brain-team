@@ -6,7 +6,7 @@ tier: primary
 package: Comprehensive
 start_date: 2026-10-01
 tags: [finance, mortgage, onboarding-2026-10]
-related: []
+related: ["[[Projects/00-INDEX]]"]
 ---
 
 # First Colony Mortgage
