@@ -78,6 +78,10 @@ Placement: LinkedIn primary, IG/YouTube for leadership and culture, email drip, 
 ## Pillar 3 / 4 (flagged, not built): Culture and Community; Total Mortgage franchisees
 250+ franchise owners; preferred-office and ancillary services. Weight to Educate ("what happens when I have a lead") and Story (proof of execution; others promised and disappeared).
 
+## Correction — company NMLS (2026-11-30)
+
+Anthony confirmed the **company NMLS is 3112**. The guardrail line below says 557156, which was taken from the October discovery page; it is left in place per Brain practice but **3112 is the number to use** on captions and artwork until Anthony says otherwise. 557156 may be a branch or individual LO number — unverified, do not use.
+
 ## Compliance guardrails (every piece)
 - [ ] NMLS 557156 on every page and ad, IG bio, Facebook cover
 - [ ] No rates · no real numbers, payments or timelines · no situational scenarios
