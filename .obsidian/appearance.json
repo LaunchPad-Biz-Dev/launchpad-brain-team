@@ -3,5 +3,6 @@
     "folder-colors"
   ],
   "theme": "obsidian",
-  "translucency": true
+  "translucency": true,
+  "showRibbon": true
 }
