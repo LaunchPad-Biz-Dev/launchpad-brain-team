@@ -97,6 +97,15 @@ This is the core production workflow that needs to be tightened and automated. T
 
 ---
 
+### Update — 2026-11-30 (via Abril)
+
+- **Standard video editing turnaround is 5–7 business days** (supersedes the 3-5 day first-cut figure above as the number Abril quotes to clients).
+- **[[Kyle Fuller]] owns the Notion video production board** — assignment and tracking run through his board, not a shared/unowned queue.
+- **Active clients are determined by Client Portals in Notion, not the board's package list.** Don't use the production board's package column to decide who's currently active.
+- Open item (unassigned): assess the Notion video production board for post-production gaps — briefs, assignment timing, revisions, handoff to client/content calendar/ads — waiting on Abril + Kyle.
+
+Source: `Raw/Team Inbox/Abril Rodriguez/2026-11-30 — Abril Rodriguez — Day.md`.
+
 ### Phase 5: Approval & Delivery
 
 **Owner:** [[Abril Rodriguez]] (Creative Director)

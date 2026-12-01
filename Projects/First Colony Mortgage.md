@@ -32,3 +32,4 @@ First Colony Mortgage Corporation has served the lending needs of residents sinc
 ## Sync Log
 
 - **2026-11-26** — New client flagged from Notion (Onboarding status). Brain note created as placeholder. Awaiting full onboarding documentation.
+- (2026-11-30, via Cynthia) Loan officer graphics built in three colorways (White / Blue / W_B) for Eduardo Buller, Matt, Luis, Jennifer, and Nancy, all under "With NMLS." Drive: `First Colony Mortgage / With NMLS / {LO name}`. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-30 — Cynthia Hernandez — Day.md`.

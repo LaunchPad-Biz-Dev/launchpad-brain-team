@@ -182,6 +182,7 @@ $1,500 budget. Cost per conversion drifted up 18% vs July ($1.19 → $1.41) — 
 
 ## Activity Log
 
+- (2026-11-25) CCS x LaunchPad expansion call (Anthony Mendoza, Terrence Murphy/CCS, April/Emigen). Pitched agent-recruitment campaigns for money order services at liquor stores, grocery stores, and other convenience outlets (B2B distribution-agent model, not CCS's existing B2C service) — Meta/TikTok preferred over Google for this audience, lead forms with 3-4 qualifying questions, retargeting via pixels without PII. Used the [[Toro Taxes Franchise Sales]] case study (~300 franchise locations sold since 2021) as the B2B proof point. Explored undiscovered audiences: universities (money orders for passport applications) and municipalities (needs onboarding research to find real use cases). Expected timeline if CCS proceeds: leads in 30 days, sales in 90. **No decision made** — Terrence was satisfied with the explanation but did not advance to a next step. Source: `Raw/exports/notion-meeting-2026-11-25_ccs-launchpad.md`.
 - (2026-11-23, via Cynthia) Stills 4, 5, 10, 14 updated ("CCS now offers title loans," "Unexpected expenses happen," "Skip the DMV line," "Helping families since 1978"); title-loan explainer and Spanish-language landing/form graphics updated plus three additional 1.png/2.png files. Drive: CCS shared drive / Stills. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-23 — Cynthia Hernandez — Day.md`.
 - (2026-11-20, via Cynthia) December 26' Deliverable Tracker card edited; what changed is not visible to this capture. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
 - (2026-11-19, via Cynthia) Updated two approved November videos, "HOW RCHECK WORKS.mp4" and "5 THINGS TO CHECK.mp4" (19:30 UTC); edited CCS November 26' (Video Post Production Board) and December 26' (Deliverable Tracker, Graphic Design Board) Notion cards. Drive: CCS / Videos / November 26' / Edited / Approved. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-20 — Cynthia Hernandez — Day.md`.
@@ -190,3 +191,6 @@ $1,500 budget. Cost per conversion drifted up 18% vs July ($1.19 → $1.41) — 
 - (2026-11-16, via Cynthia) Nov 26' Videos: approved "5 THINGS TO CHECK.mp4," "HOW RCHECK WORKS.mp4" and "FEDERAL AGENCIES.mp4" in Edited/Approved (Kyle Fuller created the Approved folder). Drive: CCS / Videos / 2026 / November 26' / Edited / Approved. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-17 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+
+- (2026-11-25) Will CCS move forward with the expanded money-order agent-recruitment service beyond the current partnership? No commitment yet — waiting on Terrence Murphy.
+- (2026-11-25) Anthony to show Terrence sample CCS ads (carousels, etc.) and send cost-per-result / CCS results / Toro Taxes franchise results data if requested.
