@@ -155,6 +155,7 @@ the family relationships inside the firm, and what still needs confirming.
 
 ## Activity Log
 
+- (2026-12-01, via Cynthia) Holiday graphics reviewed in Drive — MNVL "Not Every Holiday Surprise" and "Hurt In Arizona" ads, MNL Toy Giveaway flyer; created MNL/MNV Team Birthday Tracker (Google Form + responses sheet) in Cynthia's My Drive. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-11-20, via Cynthia) "Bobby Birthday.png" still uploaded (Drive: Matsuda Nadig Law / Stills); Toy Drive flyer brief written (Dec 11 event, 8.5x11, Canva, due Nov 25–27, Low priority); MNL + MNV December brainstorm and MNL December 26' Notion cards edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
 - (2026-11-07, via Cynthia) "Carousel 3 - slide 2" ("We're Your Vegas Legal Team") and "Still 10" updated. Drive: Matsuda Nadig Law / Carousels / 3. Note: this file was misattributed to Wylees in the 11-06 dump — corrected here, see [[WYLEES]] Preferences & Corrections. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-07 — Cynthia Hernandez — Day.md`.
 - (2026-10-29, via Cynthia) Stills 1, 2, 4, 6 edited in November '26 Stills (Drive: Graphic Design / 2026 / November 26' / Stills); "Still 6" reads "Let Us Handle The Legal Process." Source: `Raw/Team Inbox/Cynthia Hernandez/2026-10-29 — Cynthia Hernandez — Day.md`.

@@ -163,8 +163,10 @@ New landing page **Oct 12**; offer "3-month plan: buy 2 months get 1 free + 15% 
 <!-- Sections below added 2026-10-19 per [[Client Note Schema]]; the nightly filing writes here. Dated, append-only. -->
 
 ## Preferences & Corrections
+- (2026-12-01, via Cynthia) New sub-brand "Desire by Lucky Rx" (via Ryan Alarid, All Star Agency) — brand basics: headline font a mix of MIGHT (same as Lucky Rx) and InstrumentSerif-Regular; sub head/copy in Century Gothic Pro; temp site LuckyRx.com/desire. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
+- (2026-12-01, via Cynthia) Forwarded Desire by Lucky Rx brand starter kit (logo, fonts, Pantone refs) to Kyle and Jazz for design. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-11-30, via Cynthia) Exported ad stills Still 6_AD, Still 7_AD, Still 8_AD (plus Still 7 source) to the Ads folder. Drive: `Lucky RX x LP / Dec 26' / Ads`. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-30 — Cynthia Hernandez — Day.md`.
 - (2026-11-23, via Cynthia) Updated Carousel 1 Slide 2 ("Unlearn This — Myth 01") and Carousel 3 Slide 1 ("This or That — Couples Quiz"); ad stills 1, 4, 8 ("Confidence isn't loud," "Great nights don't happen by accident," "Knock knock. It's Lucky.") with compliance disclaimer added; Still 6 video (mp4) updated. Drive: Lucky RX x LP shared drive / Stills. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-23 — Cynthia Hernandez — Day.md`.
 - (2026-11-20, via Cynthia) Posting Strategy meeting with Jillian Quaintance (All Star Agency), 10:30am; posting strategy slide deck (PDF) emailed to Jillian after the meeting (19:14 UTC); Dec 26' Ads folder updated (Stills 1–8, Thumbnails 1–3, Carousel 6 slides 2–5, updated Stills 4.png); Black Friday Reddit Carousels 1 and 2 (images 59–63) uploaded. Drive: Lucky RX x LP / Dec 26' and / Black Friday / REDDIT. Notion: Lucky RX portal / Meetings — "Posting Strategy w/ Jillian". Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
@@ -180,6 +182,7 @@ New landing page **Oct 12**; offer "3-month plan: buy 2 months get 1 free + 15% 
 - (2026-10-30, via Cynthia) "Lucky RX Brand Guide + Graphics" (5-in-1 ED Solution) filed to `2026 / Oct 26' / Organic Social / Posted`; `Stills w/ CTA` folder updated; 3 stock images added to `Photos / Stock` (couple behind glass, girl with sheets, shower image) — client attribution inferred from shared drive location, not confirmed.
 
 ## Open Items
+- (2026-12-01, via Cynthia) Colors/graphics direction for Desire by Lucky Rx — waiting on: Kyle / Jazz design.
 - (2026-11-20, from Posting Strategy meeting) Review December content in Drive, check with Ryan, decide organic vs scheduled split — waiting on: Ryan.
 - (2026-11-20, from Posting Strategy meeting) Monday.com approval-tool invite; send content approval PDF and access to Jillian — waiting on: Ryan.
 - (2026-11-20, from Posting Strategy meeting) Comment on December graphics and motion graphics, including music feedback — waiting on: Cynthia / Jillian.
