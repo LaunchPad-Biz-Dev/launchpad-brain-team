@@ -84,6 +84,7 @@ Multi-location currency exchange and financial services company operating across
   - Avoiding Failure: Customer avoids the stress, frustration, and delays of traditional banks or DMV locations
 - **SEO Keywords**: Currency exchange, check cashing, DMV registration services, community financial services, trusted financial partner, nationwide currency delivery, small business financial solutions, financial services with heart
 - **Hashtags**: #CCSCares, #FastCashCCS, #CCSFinancialServices, #CommunityFirstCCS, #OneStopFinancialShop, #YourFinancialSolution
+- **Do Not Say**: "Open 24/7" — not accurate to actual hours; removed from videos per client/team correction. (2026-12-04, via Cynthia) Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
 
 ## Google Drive Brand Assets
 [Brand Kit Folder](https://drive.google.com/drive/folders/164-7tR1JIHjhgEpZG0wP_7lZ2d5UV1J6)
@@ -177,11 +178,18 @@ $1,500 budget. Cost per conversion drifted up 18% vs July ($1.19 → $1.41) — 
 <!-- Sections below added 2026-10-19 per [[Client Note Schema]]; the nightly filing writes here. Dated, append-only. -->
 
 ## Preferences & Corrections
+- (2026-12-04, via Cynthia) Do not say "open 24/7" in CCS videos — removed from WHO IS CCS.mp4 and TO DO LIST.mp4 per a client/team review comment. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Meta's ad policy flags CCS's money/financial-topic graphics most often (less so video); no ad-compliance do's/don'ts doc exists yet — Cynthia meeting with Amber to build one. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 
 ## Decisions
+- (2026-12-04, via Cynthia) "Open 24/7" claim to be removed from CCS videos going forward. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Hold CCS graphic revisions until the brief is updated after the Meta ad-policy review. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
-
+- (2026-12-04, via Cynthia) Video revision comments: "remove open 24/7 pls" on WHO IS CCS.mp4 (resolved by Bryan Jean Umlas); similar "remove open 24/7" comment on TO DO LIST.mp4 and a cursive-lettering check on POEM.mp4 (editor Munzelle Jazz Yamsuan) — client attribution for the latter two inferred, not Drive-confirmed. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
+- (2026-11-27, via Cynthia's team-inbox dump) Meta rejected appeals on 9 ads (Foreign Currency Videos; Title Loans Message and Site Form campaigns; Store Locator EN/ES), Nov 26 03:17–03:38 UTC. A separate Meta "ads approved" notice arrived Nov 26 18:21 UTC but did not name the account — unconfirmed if this was CCS. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-27 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Ads rejected on Meta; graphic revisions put on hold pending an ad-policy review meeting with Amber. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
+- (2026-11-24, via Cynthia) December 26' Still 4 and Still 5 updated; new "Approved" folder created under December 26'; CCS December 26' Graphic Design Board card edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-24 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) RCheck still ("Still 9") reviewed in Drive. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-11-25) CCS x LaunchPad expansion call (Anthony Mendoza, Terrence Murphy/CCS, April/Emigen). Pitched agent-recruitment campaigns for money order services at liquor stores, grocery stores, and other convenience outlets (B2B distribution-agent model, not CCS's existing B2C service) — Meta/TikTok preferred over Google for this audience, lead forms with 3-4 qualifying questions, retargeting via pixels without PII. Used the [[Toro Taxes Franchise Sales]] case study (~300 franchise locations sold since 2021) as the B2B proof point. Explored undiscovered audiences: universities (money orders for passport applications) and municipalities (needs onboarding research to find real use cases). Expected timeline if CCS proceeds: leads in 30 days, sales in 90. **No decision made** — Terrence was satisfied with the explanation but did not advance to a next step. Source: `Raw/exports/notion-meeting-2026-11-25_ccs-launchpad.md`.
 - (2026-11-23, via Cynthia) Stills 4, 5, 10, 14 updated ("CCS now offers title loans," "Unexpected expenses happen," "Skip the DMV line," "Helping families since 1978"); title-loan explainer and Spanish-language landing/form graphics updated plus three additional 1.png/2.png files. Drive: CCS shared drive / Stills. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-23 — Cynthia Hernandez — Day.md`.
@@ -192,6 +200,9 @@ $1,500 budget. Cost per conversion drifted up 18% vs July ($1.19 → $1.41) — 
 - (2026-11-16, via Cynthia) Nov 26' Videos: approved "5 THINGS TO CHECK.mp4," "HOW RCHECK WORKS.mp4" and "FEDERAL AGENCIES.mp4" in Edited/Approved (Kyle Fuller created the Approved folder). Drive: CCS / Videos / 2026 / November 26' / Edited / Approved. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-17 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+- (2026-11-27, via Cynthia's team-inbox dump) 9 rejected Meta ad appeals (Foreign Currency Videos, Title Loans Message/Site Form, Store Locator EN/ES) need revisions to meet Meta policy — waiting on: ad revisions, Amber.
+- (2026-11-25, via Cynthia) Ad-compliance do's and don'ts notes to share on Drive — waiting on: Cynthia's meeting with Amber (not yet found in Drive as of 2026-11-27).
+- (2026-11-25, via Cynthia) CCS graphic revisions on hold — waiting on: updated brief, then Nicole.
 
 - (2026-11-25) Will CCS move forward with the expanded money-order agent-recruitment service beyond the current partnership? No commitment yet — waiting on Terrence Murphy.
 - (2026-11-25) Anthony to show Terrence sample CCS ads (carousels, etc.) and send cost-per-result / CCS results / Toro Taxes franchise results data if requested.

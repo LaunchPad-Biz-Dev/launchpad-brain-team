@@ -68,5 +68,6 @@ See [[Departments/Productions Department]] for the department-level view.
 ## Decisions
 
 ## Activity Log
+- (2026-11-26, via Cynthia's team-inbox dump) "November 2026 / RAW / Audio" folder created by Kyle Fuller (09:28 UTC) for Launchpad Podcasts — waiting on audio upload. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-26 — Cynthia Hernandez — Day.md`.
 
 ## Open Items

@@ -207,6 +207,7 @@ Sobel requested to review high-level content strategy for the rest of the year �
 ## Decisions
 
 ## Activity Log
+- (2026-12-03, via Cynthia) Amber Nardo added to and accepted the "Sobel AH" Pinterest board. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
 - (2026-11-12, via Cynthia) Set up Dec 26' folder structure for Sobel At Home (Brand Guidlines, Graphics, Photo, Video + Ads/Carousels/Stills subfolders) and uploaded Brand Overview.pdf, Color + Typography.pdf, and White Sale Concept.pdf ("The Art of a Hotel Bed"). Drive: Sobel Westex / Sobel At Home / Brand Guidlines. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-13 — Cynthia Hernandez — Day.md`.
 
 ## Open Items

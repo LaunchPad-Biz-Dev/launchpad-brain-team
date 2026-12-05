@@ -184,5 +184,11 @@ the family relationships inside the firm, and what still needs confirming.
 ## Decisions
 
 ## Activity Log
+- (2026-12-03, via Cynthia) MNL/MNVL Birthday Posts card moved to Needs Review (team birthday tracker form collecting responses). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
+- (2026-11-27, via Cynthia's team-inbox dump) MNVL December 26' moved to Needs Review by Nicole Atienza (23:48 UTC); graphics uploaded 23:40–23:47 UTC. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-27 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) MNVL December 26' Deliverable Tracker card edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
+- (2026-11-24, via Cynthia) MNVL December 26' cards edited on the Graphic Design Board and Deliverable Tracker. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-24 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+- (2026-12-03, via Cynthia) Review MNL/MNVL birthday post graphics — waiting on: Cynthia.
+- (2026-11-27, via Cynthia's team-inbox dump) MNVL December 26' graphics — waiting on: Cynthia's review (Notion: Graphic Design Board).

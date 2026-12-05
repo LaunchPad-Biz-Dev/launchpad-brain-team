@@ -232,7 +232,10 @@ No active deliverables found in Notion Deliverable Tracker for this cycle.
 
 ## Activity Log
 
+- (2026-11-27, via Cynthia's team-inbox dump) BWU December 26' moved to Needs Review by Arija Imendia (13:02 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-27 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Thanksgiving BWU.png updated; new "Approved" folder created; BWU December 26' cards edited on the Graphic Design Board and Deliverable Tracker. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 - (2026-11-05, via Cynthia) New "ToroCon 26'" Drive folder created with two PDFs for Toro Taxes: "BWU × Toro Taxes — Area Rep Day (Franchisees).pdf" and "Brand With Us at ToroCon 2026 — Vendors & General Session.pdf". Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-05 — Cynthia Hernandez — Day.md`. Related: ToroCon event is Nov 9-11 — see [[project_mnl_election_videos]]-adjacent ToroCon preprod past-due flag in daily briefings.
 - (2026-10-29, via Cynthia) November '26 graphics (1–4.png: printing, winter events, business card refresh) moved into a new "Approved" folder (Drive: Graphics / 2026 / Nov 26' / Approved / Stills). Approver not recorded in Drive. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-10-29 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+- (2026-11-27, via Cynthia's team-inbox dump) BWU December 26' graphics — waiting on: Cynthia's review (Notion: Graphic Design Board).

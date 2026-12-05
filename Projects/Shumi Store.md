@@ -425,12 +425,19 @@ Items that would meaningfully improve agent output if answered:
 - (2026-12-01, via Cynthia) LaunchPad will build the Gleam giveaway plan and send it to Shumi for client confirmation. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
+- (2026-12-04, via Cynthia) Forwarded the "Shumi Next Steps" email chain to Anthony Mendoza. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
+- (2026-12-03, via Cynthia) Forwarded the 12-01 "Shumi Next Steps" email (client to-do list) to Amber Nardo. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
+- (2026-11-26, via Cynthia's team-inbox dump) December 26' Stills 9–10 and Carousels 1–4 uploaded by Lucky Mantibe (15:36–15:39 UTC), not yet reviewed; Videos / December 26' / Raw folder created by Kyle Fuller (09:29 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-26 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Black Friday 2.png updated (20:38 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
+- (2026-11-24, via Cynthia) Shumi December 26' Graphic Design Board card edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-24 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) Sent post-meeting next-steps email and slide deck to Nghia Hoang (cc Kyle, Anthony, Abril). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-11-19, via Cynthia) S-Tier board design (36 x 48 in, PDF + Canva file) emailed to Nghia at Shumi, cc Abril/Anthony/Kyle (19:06 UTC); Black Friday Post (30% off) uploaded to Drive Stills (19:39 UTC); Shumi December 26' Graphic Design Board card edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-20 — Cynthia Hernandez — Day.md`.
 - (2026-11-17, via Cynthia) Reviewed November 26' Edited/Approved videos. Drive: Shumi Nation / Videos / November 26' / Edited / Approved. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-18 — Cynthia Hernandez — Day.md`.
 - (2026-11-09, via Notion meeting sync, STUB — flag for follow-up) [[Raw/exports/notion-meeting-2026-11-03_shumi-weekly|Shumi x LaunchPad Weekly]] (2026-11-03) — Anthony, Cynthia Overton, Apollo, Nghia Hoang + team. Notion export only captured generic topic headers (weekly content performance, calendar items, anime/collectibles creative direction, engagement metrics, next week's priorities) — no actual decisions or numbers came through in the sync. Same metadata-only pattern as other recent Notion meeting exports (see [[Intelligence/Compile Synthesis — Notion Meeting Sync Stub Gap 2026-11-09]]).
 
 ## Open Items
+- (2026-12-04, via Cynthia) Client to-do list (FB business partner access, YouTube access, ManyChat, care package, Gleam plan) — now with Anthony — waiting on: Nghia Hoang; Anthony.
+- (2026-11-26, via Cynthia's team-inbox dump) December 26' Stills 9–10 and Carousels 1–4 (uploaded by Lucky Mantibe) — waiting on: review.
 - (2026-11-19, via Cynthia) S-Tier board (36x48in) sent to Nghia — waiting on: Nghia to confirm print or request changes.
 - (2026-12-01, via Cynthia) Facebook page partner access still missing in GHL status — LaunchPad not yet added as business partner; YouTube access also needed — waiting on: Nghia Hoang.
 - (2026-12-01, via Cynthia) Care package + HereToy boxes, ManyChat access, weekly new-drops list, print & ship S-tier board — waiting on: Nghia Hoang.

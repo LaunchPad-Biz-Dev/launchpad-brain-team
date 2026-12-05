@@ -222,10 +222,13 @@ Target CPL: **not yet set** — needs Amber.
 ## Decisions
 
 ## Activity Log
+- (2026-12-04, via Cynthia) Kyle confirmed the team will revise the brand assets/clips per the client's ToroCon hype-video feedback. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
+- (2026-12-03, via Cynthia) Client asked where the Toro Taxes logo used in the ToroCon hype videos came from and requested several skit clips be replaced with more professional visuals; flagged to Kyle Fuller (Cynthia cc'd). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
 - (2026-11-25) Cited as the B2B proof point (~300 franchise locations sold since 2021 via audience targeting + custom content + branded CRM) in Anthony's expansion pitch to [[Continental Currency Services]] for a money-order agent-recruitment campaign. Source: `Raw/exports/notion-meeting-2026-11-25_ccs-launchpad.md`.
 - (2026-11-17, via Cynthia) Edited Dec 26' STILLS / 8.png; reviewed Colorado Mixer event photos (EVENT GALERY / Selected) and arija's Dec 26' Carousels 5 and 6 — arija updated the slides again after Cynthia's review, approval status not yet visible in Drive. Drive: Toro Taxes Franchise Sales / Graphics. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-18 — Cynthia Hernandez — Day.md`.
 - (2026-11-07, via Cynthia dump) TORO promo motion-graphics cuts uploaded by jazz (noted for context from a teammate's activity, not confirmed as reviewed/approved). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-07 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+- (2026-12-04, via Cynthia) ToroCon hype videos: logo source question + skit-clip replacement with more professional visuals — waiting on: Kyle Fuller.
 - ToroCon promo motion-graphics cuts (uploaded by jazz, 2026-11-07) — review/approval status not recorded — waiting on: confirmation before ToroCon (Nov 9-11).
 - Dec 26' Carousels 5 and 6 — waiting on: arija / Cynthia re-approval after arija's 2026-11-17 slide updates.

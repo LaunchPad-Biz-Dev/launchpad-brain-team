@@ -151,10 +151,16 @@ the family relationships inside the firm, and what still needs confirming.
 - (2026-11-20, via Cynthia's team-inbox dump) Toy Drive flyer brief states the event date as Fri Dec 11, 2026, but the MNL brainstorm notes still mark it "confirm w/ Ben" — brief is likely authoritative; verify before the flyer prints. Source: same dump.
 
 ## Decisions
+- (2026-11-25, via Cynthia) Arija takes over the Toy Drive flyer from Lucky (out sick); flyer should be colorful, Christmassy, kid-focused with toys — not the usual blue brand look (for physical posting); deadline moved to end of the week (updates the 11-20 due-date note). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 - (2026-11-20, via Cynthia) Toy Drive flyer does not need to follow MNL brand colors — bright, kid-friendly Christmas look; no taco price on flyer (TBD). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
 
+- (2026-12-03, via Cynthia) MNL/MNV Team Birthday Tracker form collecting responses; Arija's "MNL/MNVL Birthday Posts" card ("Cristal Birthday.png") moved to Needs Review (23:24 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
+- (2026-12-02, via Cynthia) MNL Toy Giveaway Flyer.png updated (00:06 UTC Dec 3). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-02 — Cynthia Hernandez — Day.md`.
+- (2026-11-27, via Cynthia's team-inbox dump) MNL December 26' moved to Needs Review by Nicole Atienza (23:36 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-27 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Toy Drive flyer brief given to the team in a GD Meet; MNL Toy Drive 1.png updated (23:59 UTC); Toy Drive card edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
+- (2026-11-24, via Cynthia) MNL December 26' and Toy Drive cards edited on the Graphic Design Board; MNL December 26' Deliverable Tracker card edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-24 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) Holiday graphics reviewed in Drive — MNVL "Not Every Holiday Surprise" and "Hurt In Arizona" ads, MNL Toy Giveaway flyer; created MNL/MNV Team Birthday Tracker (Google Form + responses sheet) in Cynthia's My Drive. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-11-20, via Cynthia) "Bobby Birthday.png" still uploaded (Drive: Matsuda Nadig Law / Stills); Toy Drive flyer brief written (Dec 11 event, 8.5x11, Canva, due Nov 25–27, Low priority); MNL + MNV December brainstorm and MNL December 26' Notion cards edited. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
 - (2026-11-07, via Cynthia) "Carousel 3 - slide 2" ("We're Your Vegas Legal Team") and "Still 10" updated. Drive: Matsuda Nadig Law / Carousels / 3. Note: this file was misattributed to Wylees in the 11-06 dump — corrected here, see [[WYLEES]] Preferences & Corrections. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-07 — Cynthia Hernandez — Day.md`.
@@ -162,4 +168,7 @@ the family relationships inside the firm, and what still needs confirming.
 - (2026-10-28, via Cynthia) "Still 1.png" (case-reminder graphic) edited in Nov 26' Stills, inferred as MNL from "Talk to MNL" image text (not Drive-folder-confirmed). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-10-28 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
-- (2026-11-20, via Cynthia) Toy Drive flyer design — waiting on: designer (Not started; event date to double-check with Ben per brainstorm notes; tents-with-logos question to ask Anthony). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
+- (2026-12-03, via Cynthia) Review MNL/MNVL birthday post graphics — waiting on: Cynthia.
+- (2026-11-27, via Cynthia's team-inbox dump) MNL December 26' graphics — waiting on: Cynthia's review (Notion: Graphic Design Board).
+- (2026-11-25, via Cynthia) Toy Drive event time not yet set — waiting on: MNL to confirm.
+- (2026-11-20, via Cynthia) Toy Drive flyer design — waiting on: designer (Not started; event date to double-check with Ben per brainstorm notes; tents-with-logos question to ask Anthony). **Update (2026-12-02, via Cynthia): flyer now in production and Arija has taken over the design — see Activity Log 2026-11-25 and 2026-12-02.** Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.

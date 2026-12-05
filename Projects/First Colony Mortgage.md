@@ -32,17 +32,27 @@ First Colony Mortgage Corporation has served the lending needs of residents sinc
 <!-- Sections below added 2026-12-01 per [[Client Note Schema]]; the nightly filing writes here. Dated, append-only. -->
 
 ## Preferences & Corrections
+- (2026-11-25, via Cynthia) FCM graphics for a specific loan officer need that loan officer's own NMLS number; no known master doc of LO NMLS numbers exists yet — gap flagged by Cynthia in the team GD Meet. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) First Colony graphic used Luis's personal NMLS as the company number — correct footer is: "Luis Toro, NMLS #2097021 · First Colony Mortgage Corporation, NMLS #3112 · Equal Housing Opportunity" (each LO shows their own NMLS labeled with their name; EHO logo/statement required on every piece). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) Compliance approver on file: Caitlyn Brasfield is the client's marketing contact and approves everything for compliance. Source: same dump.
 
 ## Decisions
+- (2026-12-02, via Cynthia) Rollout of the NMLS/EHO fix: client approves a few corrected examples first, then the team swaps out the rest of the content. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-02 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Abril, confirmed by Aiden Rasa) All First Colony posts/ads now route to Caitlyn Brasfield for compliance approval before scheduling. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) Corrected content process: Drive link to Aiden + Caitlyn for review before calendar upload, then a final calendar link sent for approval. Source: same dump.
 
 ## Activity Log
+- (2026-12-04, via Cynthia) Re-sent the FCM Drive link for the corrected NMLS/EHO content examples after Aiden Rasa reported the original link invalid; Aiden confirmed the new link works. Rob Yamaguchi asked the team to send Carolina Davila the office videos recorded at the office. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
+- (2026-12-03, via Cynthia) Amber Nardo added to and accepted the FCM Pinterest board. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
+- (2026-12-02, via Cynthia) Sent "Updated Content Examples" email (corrected NMLS # + Equal Housing Opportunity statement, FCM Drive folder link) to Caitlyn Brasfield and Aiden Rasa for approval. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-02 — Cynthia Hernandez — Day.md`.
 - (2026-12-01, via Cynthia) Compliance flag caught on ITIN post — wrong NMLS on Luis's graphic; carousel slides (2, 4, 5, 6) reviewed in Drive; Cynthia replied to client committing to corrected NMLS/EHO content and a Drive review link. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
+- (2026-11-25, via Cynthia) Christmas graphic.png updated; new "Approved" folder created with approved 1.png; FCM December 26' Deliverable Tracker/Graphic Design Board cards edited; NMLS question raised in the team GD Meet. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
+- (2026-11-24, via Cynthia) November 26' approved Stills 1–10, Ads AD-1–AD-5, and Carousels 1–6 (all slides) uploaded to a new "Approved" folder. Drive: First Colony Mortgage / November 26' / Approved. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-24 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+- (2026-12-04, via Cynthia) Approval of corrected NMLS/EHO content examples still pending ("will get approval back as soon as possible") — waiting on: Aiden Rasa / Caitlyn Brasfield.
+- (2026-12-04, via Cynthia) Send office videos recorded at the office to Carolina Davila and her assistant — waiting on: Aiden Rasa or Launchpad team.
+- (2026-11-25, via Cynthia) NMLS numbers per loan officer — waiting on: Cynthia to ask FCM / find or build a master doc.
 - (2026-12-01, via Cynthia) Update all graphics and videos with correct LO NMLS + company NMLS #3112 + EHO, then send Drive link for review — waiting on: LaunchPad team, then Aiden Rasa / Caitlyn Brasfield approval.
 - (2026-12-01, via Cynthia) Aiden asked for LaunchPad's pre-publish compliance review process; Abril offered a call — waiting on: Aiden Rasa.
 
