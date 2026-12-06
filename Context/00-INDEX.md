@@ -3,13 +3,13 @@ title: Context — Map of Content
 type: moc
 status: active
 tier: primary
-last_updated: 2026-11-29
-last_updated: 2026-11-29
+last_updated: 2026-12-06
+last_updated: 2026-12-06
 ---
 
 # Context — Map of Content
 
-*Auto-maintained by `brain-link-density.py`. Last rebuild: 2026-11-29.*
+*Auto-maintained by `brain-link-density.py`. Last rebuild: 2026-12-06.*
 
 ## All notes (20)
 

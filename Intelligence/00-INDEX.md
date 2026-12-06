@@ -3,15 +3,15 @@ title: Intelligence — Map of Content
 type: moc
 status: active
 tier: secondary
-last_updated: 2026-11-29
-last_updated: 2026-11-29
+last_updated: 2026-12-06
+last_updated: 2026-12-06
 ---
 
 # Intelligence — Map of Content
 
-*Auto-maintained by `brain-link-density.py`. Last rebuild: 2026-11-29.*
+*Auto-maintained by `brain-link-density.py`. Last rebuild: 2026-12-06.*
 
-## All notes (243)
+## All notes (247)
 
 - [[2026-04-20-Apollo-Voice-Interface-Idea]]
 - [[2026-04-21-Proposal-Reference-PDFs]]
@@ -242,6 +242,10 @@ last_updated: 2026-11-29
 - [[Trend Brief — 2026-11-25]]
 - [[Trend Brief — 2026-11-26]]
 - [[Trend Brief — 2026-11-27]]
+- [[Trend Brief — 2026-12-01]]
+- [[Trend Brief — 2026-12-02]]
+- [[Trend Brief — 2026-12-03]]
+- [[Trend Brief — 2026-12-04]]
 - [[Veronica AI Assistant]]
 - [[Weekly Health Report - 2026-04-03]]
 - [[Weekly Health Report - 2026-04-21]]
