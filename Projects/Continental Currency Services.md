@@ -186,6 +186,7 @@ $1,500 budget. Cost per conversion drifted up 18% vs July ($1.19 → $1.41) — 
 - (2026-11-25, via Cynthia) Hold CCS graphic revisions until the brief is updated after the Meta ad-policy review. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
+- (2026-12-08, via Cynthia) Reviewed POEM.mp4 in Approved; her cursive-letter comment ("its cursive C") was answered and resolved. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-08 — Cynthia Hernandez — Day.md`.
 - (2026-12-04, via Cynthia) Video revision comments: "remove open 24/7 pls" on WHO IS CCS.mp4 (resolved by Bryan Jean Umlas); similar "remove open 24/7" comment on TO DO LIST.mp4 and a cursive-lettering check on POEM.mp4 (editor Munzelle Jazz Yamsuan) — client attribution for the latter two inferred, not Drive-confirmed. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
 - (2026-11-27, via Cynthia's team-inbox dump) Meta rejected appeals on 9 ads (Foreign Currency Videos; Title Loans Message and Site Form campaigns; Store Locator EN/ES), Nov 26 03:17–03:38 UTC. A separate Meta "ads approved" notice arrived Nov 26 18:21 UTC but did not name the account — unconfirmed if this was CCS. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-27 — Cynthia Hernandez — Day.md`.
 - (2026-11-25, via Cynthia) Ads rejected on Meta; graphic revisions put on hold pending an ad-policy review meeting with Amber. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.

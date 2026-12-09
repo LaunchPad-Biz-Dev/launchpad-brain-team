@@ -78,12 +78,15 @@ Operational and results-focused. Professional but accessible. Emphasizes efficie
 ## Preferences & Corrections
 
 ## Decisions
+- (2026-12-08, via Cynthia) Cynthia named art director and design lead on the Summit Elevate PowerPoint deck template moodboard; first round due Mon 2026-12-21 — Abril Rodriguez. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-08 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
+- (2026-12-08, via Cynthia) Named art director and design lead on a PowerPoint deck template (Summit Elevate moodboard). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-08 — Cynthia Hernandez — Day.md`.
 - (2026-11-24, via Cynthia) Stills / 5.png updated. Drive: Diversified Restaurant Group / Stills. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-24 — Cynthia Hernandez — Day.md`.
 - (2026-11-23, via Cynthia) Christmas video 1.mp4 and still 4.png updated. Drive: Diversified Restaurant Group shared drive. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-23 — Cynthia Hernandez — Day.md`.
 - (2026-11-16, via Cynthia) Taco Bell Cantinas: created "Photos from Heather" under Photos and uploaded 10 event photos. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-17 — Cynthia Hernandez — Day.md`.
 - (2026-11-07, via Cynthia) "Arby's Food Truck Social" Canva design being edited at run time. "nov shoot" Raw/Edited folders created by anthony (noted for context, not Cynthia's own work). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-07 — Cynthia Hernandez — Day.md`.
 
 ## Open Items
+- (2026-12-08, via Cynthia) Summit Elevate deck spec: 12–15 layouts (agenda, break, title, speaker(s), image + text, data, copy only, timeline, quote); few charts, "some generic diagram slides would be nice"; light, inspirational/aspirational tones — Haley Stevenson. First round due 2026-12-21; whether slide copy is ready is still unanswered — waiting on: Haley Stevenson.
 - Taco Bell Cantinas event photos from Heather (uploaded 2026-11-16) — waiting on: next step unknown, not visible in Drive (2026-11-16, via Cynthia).

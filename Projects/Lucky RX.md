@@ -177,6 +177,7 @@ New landing page **Oct 12**; offer "3-month plan: buy 2 months get 1 free + 15% 
 - (2026-11-25, via Cynthia) Meta's ad policy flags Lucky Rx's sexual-health content most on graphics (less so video); no ad-compliance do's/don'ts doc exists yet — Cynthia meeting with Amber to build one (same gap flagged on [[Continental Currency Services]]). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-25 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
+- (2026-12-08, via Cynthia) Reviewed the Lucky Wow / Desire ad videos (Upgrade, Girl Talk, Communication, Intimacy, Signs, I Noticed, Decades) in Drive; team (Ral, Bryan, Jazz, Ryan Alarid) revised them later in the day. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-08 — Cynthia Hernandez — Day.md`.
 - (2026-12-04, via Cynthia) Canva comment "swap logo to white pls" (Desire) resolved by Nicole; Nicole and Arija updated the "LuckyLady (Desire) Mockup Examples" card. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
 - (2026-12-03, via Cynthia) Briefed Arija and Nicole in Canva for 4 Desire mockups (2 stills, 2 carousels); followed up with Nicole on the Notion "LuckyLady (Desire) Mockup Examples" card. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
 - (2026-12-02, via Cynthia) Set up "Desire (Lady Version) / Brand Kit / Logos" in Drive with pink and white logos; forwarded Ryan Alarid's brand starter kit to Arija for design. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-02 — Cynthia Hernandez — Day.md`.

@@ -155,7 +155,7 @@ the family relationships inside the firm, and what still needs confirming.
 - (2026-11-20, via Cynthia) Toy Drive flyer does not need to follow MNL brand colors — bright, kid-friendly Christmas look; no taco price on flyer (TBD). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-21 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
-
+- (2026-12-08, via Cynthia) cc'd on "Social Media Calendar is ready" emails sent to the client. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-08 — Cynthia Hernandez — Day.md`.
 - (2026-12-03, via Cynthia) MNL/MNV Team Birthday Tracker form collecting responses; Arija's "MNL/MNVL Birthday Posts" card ("Cristal Birthday.png") moved to Needs Review (23:24 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
 - (2026-12-02, via Cynthia) MNL Toy Giveaway Flyer.png updated (00:06 UTC Dec 3). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-02 — Cynthia Hernandez — Day.md`.
 - (2026-11-27, via Cynthia's team-inbox dump) MNL December 26' moved to Needs Review by Nicole Atienza (23:36 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-27 — Cynthia Hernandez — Day.md`.

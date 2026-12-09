@@ -425,6 +425,7 @@ Items that would meaningfully improve agent output if answered:
 - (2026-12-01, via Cynthia) LaunchPad will build the Gleam giveaway plan and send it to Shumi for client confirmation. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-01 — Cynthia Hernandez — Day.md`.
 
 ## Activity Log
+- (2026-12-08, via Cynthia) 14 December posts submitted for her approval in the social scheduler; reviewed giveaway graphics 6.png and 7.png; "Shumi December 26'" Notion card moved to Needs Review by Lucky Mantibe. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-08 — Cynthia Hernandez — Day.md`.
 - (2026-12-04, via Cynthia) Forwarded the "Shumi Next Steps" email chain to Anthony Mendoza. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-04 — Cynthia Hernandez — Day.md`.
 - (2026-12-03, via Cynthia) Forwarded the 12-01 "Shumi Next Steps" email (client to-do list) to Amber Nardo. Source: `Raw/Team Inbox/Cynthia Hernandez/2026-12-03 — Cynthia Hernandez — Day.md`.
 - (2026-11-26, via Cynthia's team-inbox dump) December 26' Stills 9–10 and Carousels 1–4 uploaded by Lucky Mantibe (15:36–15:39 UTC), not yet reviewed; Videos / December 26' / Raw folder created by Kyle Fuller (09:29 UTC). Source: `Raw/Team Inbox/Cynthia Hernandez/2026-11-26 — Cynthia Hernandez — Day.md`.
@@ -436,6 +437,8 @@ Items that would meaningfully improve agent output if answered:
 - (2026-11-09, via Notion meeting sync, STUB — flag for follow-up) [[Raw/exports/notion-meeting-2026-11-03_shumi-weekly|Shumi x LaunchPad Weekly]] (2026-11-03) — Anthony, Cynthia Overton, Apollo, Nghia Hoang + team. Notion export only captured generic topic headers (weekly content performance, calendar items, anime/collectibles creative direction, engagement metrics, next week's priorities) — no actual decisions or numbers came through in the sync. Same metadata-only pattern as other recent Notion meeting exports (see [[Intelligence/Compile Synthesis — Notion Meeting Sync Stub Gap 2026-11-09]]).
 
 ## Open Items
+- (2026-12-08, via Cynthia) Approve 14 scheduled posts (Dec 9–31); first goes out Dec 9 11:00 AM PST — waiting on: Cynthia.
+- (2026-12-08, via Cynthia) Review "Shumi December 26'" graphics card (Needs Review) — waiting on: Cynthia.
 - (2026-12-04, via Cynthia) Client to-do list (FB business partner access, YouTube access, ManyChat, care package, Gleam plan) — now with Anthony — waiting on: Nghia Hoang; Anthony.
 - (2026-11-26, via Cynthia's team-inbox dump) December 26' Stills 9–10 and Carousels 1–4 (uploaded by Lucky Mantibe) — waiting on: review.
 - (2026-11-19, via Cynthia) S-Tier board (36x48in) sent to Nghia — waiting on: Nghia to confirm print or request changes.
